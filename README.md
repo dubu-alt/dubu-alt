@@ -84,6 +84,7 @@
 | [**discord-codyssey-coach**](https://github.com/dubu-alt/discord-codyssey-coach) | 학습 진행률과 일정 위험도를 챙겨주는 스터디 코치 봇 | Python · Discord |
 | [**spass-to-csv**](https://github.com/dubu-alt/spass-to-csv) | 삼성패스 백업(.spass)을 CSV 로 바꿔주는 GUI/CLI 변환기 | Python |
 | [**cocoa_app**](https://github.com/dubu-alt/cocoa_app) | 맥에서 한글 파일명 자음 · 모음이 갈라지는 문제(NFD)를 드래그 한 번에 고치는 앱 | Swift |
+| [**LimoDrop**](https://github.com/dubu-alt/LimoDrop) | USB나 Wi-Fi로 연결한 안드로이드 폰 파일을 썸네일과 함께 보고, 끌어다 놓기로 Mac과 주고받는 앱 | Swift |
 
 <br/>
 
